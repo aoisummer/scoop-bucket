@@ -2,11 +2,11 @@
     "homepage": "https://github.com/netchx/netch",
     "description": "A simple proxy client",
     "license": "GPL-3.0",
-    "version": "2.1.6",
+    "version": "2.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/netchx/netch/releases/download/2.1.6/Netch-2.1.6-winui-x64-framework-dependent.7z",
-            "hash": "6552a948fda51893900616f0fb5f781ed7159ef88cfa5076a120c3655896861f"
+            "url": "https://github.com/netchx/netch/releases/download/2.2.0/Netch-2.2.0-winui-x64-framework-dependent.7z",
+            "hash": "84a3fa5ed59b0ecfc9b876431a6fb6a43cffd485e0cdcfd30e35bc9ad388bd6d"
         }
     },
     "persist": [
